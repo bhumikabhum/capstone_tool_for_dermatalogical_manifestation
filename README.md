@@ -1,0 +1,1 @@
+# capstone_tool_for_dermatalogical_manifestation
